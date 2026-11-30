@@ -1,14 +1,4 @@
-### 🤝 I'm Adam, an aspiring software developer 💻
-  
-<br/>  
-  
-● 🧑‍💻 I’m currently learning Python
-  
-  
-● 🎓 I’m currently on Software Development Course
-  
- 
-<br/>  
+
 
 
 ## My Skill Set  
